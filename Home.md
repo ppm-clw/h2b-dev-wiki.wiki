@@ -9,7 +9,7 @@
 * 開発の仕方
   * 開発の流れ
 * 開発チュートリアル
-  * [Gitの使い方](gitの使い方)　
+  * [Git/GitHubの使い方](gitの使い方)　
   * HelloWorld
     * [Python](Python_HelloWorld)
     * [Flask](Flask_HelloWorld)
