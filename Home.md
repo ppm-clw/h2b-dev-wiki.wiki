@@ -11,7 +11,7 @@
 * 開発チュートリアル
   * [Gitの使い方](gitの使い方)　
   * HelloWorld
-    * Python
+    * [Python](Python_HelloWorld)
     * Flask
     * DialogFlow
 
