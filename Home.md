@@ -5,7 +5,7 @@
 * 全体
   * プロダクトバックログ：[Trello](Trello)
   * WBSガントチャート:[Brabio](プロジェクト管理)
-* 開発
+* 開発環境
   * [ローカル環境](ローカル環境)
   * [テスト環境](テスト環境)
   * チュートリアル
@@ -13,3 +13,7 @@
     * PythonのHelloWorld
     * DialogFlowのHelloWorld
     * FlaskのHelloWorld　
+
+* 開発の仕方
+  * 開発の流れ
+
