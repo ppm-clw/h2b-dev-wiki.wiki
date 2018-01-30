@@ -1,0 +1,32 @@
+# gitの使い方
+
+#### 1. ローカルリポジトリ作成（init）
+sampleというフォルダを作成して、gitリポジトリを作成する
+```
+# mkdir sample
+# cd sample
+# git init
+```
+
+#### 2. ローカルリポジトリにコミット(commit)
+適当なファイルを作成して、commitすることで、ローカル環境で差分管理ができる。
+```
+# cd sample
+# vi README.md
+適当に何か記入
+# git add .
+# git commit -m "first commit"
+```
+
+#### 3. リモートリポジトリ作成(リポジトリが現存する場合は不要）
+githubでリポジトリを作成する。「new repository」ボタン  
+READMEファイルをローカルで作成済みの場合は、「Initialize this repository with a README」はチェックしないこと。  
+
+#### 4. リモートリポジトリにプッシュ（push）
+ローカルのファイルをリモートリポジトリにプッシュして反映する。
+```
+# git remote add origin http://xxxx ←origin変数にgithub-urlを保存
+# git push origin master ←masterブランチへのpush
+
+
+
