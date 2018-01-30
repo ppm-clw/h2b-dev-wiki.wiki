@@ -14,8 +14,13 @@
     * [Python](Python_HelloWorld)
     * [Flask](Flask_HelloWorld)
     * [DialogFlow](DialogFlow_HelloWorld)
-
-
+* 開発ノウハウ
+  * Python
+  * Flask
+  * DialogFlow
+  * 機械学習ライブラリ
+  * 自然言語処理
+  * チャットボット開発
 
 ## ツールまとめ
 |ツール名 | 利用用途 | URL |
