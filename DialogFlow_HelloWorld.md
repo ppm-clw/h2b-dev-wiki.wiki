@@ -1,9 +1,10 @@
-### DialogFlowとは？
+## DialogFlowとは？
 言語解析システム。音声認識や言葉のゆらぎ等の複雑な処理を行ってくれる。
-### Googleアカウント取得
+## Googleアカウント取得
 Googleアカウントを取得してログインすれば、コンソールを利用することができる。  
 https://dialogflow.com/  
 
+## 初級編
 ### Intents作成
 「Create Intenｔs」ボタンから、「User says」、「Text Response」に、質問文、返答文を記入する。 
 ``` 
@@ -18,3 +19,7 @@ Text Response：「こんにちわ。今日の天気は晴れです。」
 U:こんにちわ。
 D:こんにちわ。今日の天気は晴れです。
 ```
+## 中級編
+Entityから言語ゆらぎを定義して学習した回答をさせる。
+## 上級編
+FullFillment（WebFook）を利用して、外部サーバから値を取得して動的に会話をさせる。
