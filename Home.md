@@ -2,19 +2,19 @@
 * 全体
   * プロダクトバックログ：[Trello](Trello)
   * WBSガントチャート:[Brabio](プロジェクト管理)
-* 開発環境
+* 開発環境の構築
   * [ローカル環境](ローカル環境)
   * [テスト環境](テスト環境)
-  * チュートリアル
-    * [Gitの使い方](gitの使い方)　
-    * HelloWorld　　　　　　
-    　　* Python
-    　　* Flask
-    　　* DialogFlow
-
-
 * 開発の仕方
   * 開発の流れ
+* 開発チュートリアル
+  * [Gitの使い方](gitの使い方)　
+  * HelloWorld
+    * Python
+    * Flask
+    * DialogFlow
+
+
 
 ## ツールまとめ
 |ツール名 | 利用用途 | URL |
