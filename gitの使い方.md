@@ -27,6 +27,6 @@ READMEファイルをローカルで作成済みの場合は、「Initialize thi
 ```
 # git remote add origin http://xxxx ←origin変数にgithub-urlを保存
 # git push origin master ←masterブランチへのpush
-
+```
 
 
