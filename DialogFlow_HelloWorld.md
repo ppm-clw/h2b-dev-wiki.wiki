@@ -1,6 +1,8 @@
 ### DialogFlowとは？
-https://dialogflow.com/  
 言語解析システム。音声認識や言葉のゆらぎ等の複雑な処理を行ってくれる。
+### Googleアカウント取得
+Googleアカウントを取得してログインすれば、コンソールを利用することができる。  
+https://dialogflow.com/  
 
 ### Intents作成
 「Create Intenｔs」ボタンから、「User says」、「Text Response」に、質問文、返答文を記入する。 
