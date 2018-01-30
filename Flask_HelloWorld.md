@@ -1,5 +1,6 @@
 
 ## FlaskでHelloWorld
+* ソースフォルダの作成
 ```
 cd
 mkdir flask
@@ -23,7 +24,8 @@ def good():
 if __name__ == "__main__":
     app.run(debug=True)
 ```
-##　サーバ起動＆動作確認
+
+## サーバ起動＆動作確認
 ```
 # python hello.py
 ```
