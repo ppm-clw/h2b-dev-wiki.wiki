@@ -1,5 +1,5 @@
 # gitの使い方
-
+## GithubへのPush方法
 #### 1. ローカルリポジトリ作成（init）
 sampleというフォルダを作成して、gitリポジトリを作成する
 ```
@@ -28,5 +28,7 @@ READMEファイルをローカルで作成済みの場合は、「Initialize thi
 # git remote add origin http://xxxx ←origin変数にgithub-urlを保存
 # git push origin master ←masterブランチへのpush
 ```
+## 便利コマンド
+https://qiita.com/konweb/items/621722f67fdd8f86a017
 
 
