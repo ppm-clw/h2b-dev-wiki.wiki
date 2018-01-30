@@ -28,7 +28,16 @@ READMEファイルをローカルで作成済みの場合は、「Initialize thi
 # git remote add origin http://xxxx ←origin変数にgithub-urlを保存
 # git push origin master ←masterブランチへのpush
 ```
+
 ## 便利コマンド
 https://qiita.com/konweb/items/621722f67fdd8f86a017
+
+## PullRequest方法
+https://qiita.com/samurairunner/items/7442521bce2d6ac9330b
+
+## GitFlowの使い方
+https://qiita.com/KosukeSone/items/514dd24828b485c69a05
+
+
 
 
