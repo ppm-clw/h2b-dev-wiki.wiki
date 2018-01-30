@@ -1,7 +1,10 @@
 # Trello
 開発でやることと担当ふりはTrelloで管理する。
 必須はインストールしてください。
-## Chromeプラグイン（必須）
+### カード構成
+
+### プラグイン設定
+#### Chromeプラグイン（必須）
 1. チケット番号を採番する  
 「Trello Card Numbers」  
 https://chrome.google.com/webstore/detail/trello-card-numbers/kadpkdielickimifpinkknemjdipghaf
@@ -19,7 +22,7 @@ https://elegantt.com/
 https://chrome.google.com/webstore/detail/scrum-for-trello/jdbcdblgjdpmfninkoogcfpnkjmndgje
 
 
-## Chromeプラグイン（任意）
+#### Chromeプラグイン（任意）
 1. アクティビティログを隠す  
 「Hide Activity Details for Trello」  
 https://chrome.google.com/webstore/detail/hide-activity-details-for/hcgmjpjodnakphfpegldpbcajlmpfipa
@@ -33,7 +36,7 @@ https://chrome.google.com/webstore/detail/projects-for-trello/mholjhodapabhdbcho
 https://chrome.google.com/webstore/detail/card-colors-for-trello/nodlpencjjlohojddhflnahnfpfanbjm
 
 
-## Trello参考資料
+#### Trello参考資料
 * Trello-Slack連携  
 https://seleck.cc/615
 * Trelloのおすすめ設定など  
