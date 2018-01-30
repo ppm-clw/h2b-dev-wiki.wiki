@@ -1,8 +1,8 @@
 ## まとめ
 |ツール名 | 利用用途 | URL |
-----|---- 
-| Trello | プロダクトバックログ、タスクの管理 | xxxxx |
-| Brabio | 大まかなWBSスケジュール | xxxxx |
+----|----|---- 
+| [Trello](https://trello.com/) | プロダクトバックログ、タスクの管理 | xxxxx |
+| [Brabio!](https://brabio.jp/) | 大まかなWBSスケジュール | xxxxx |
 
 ## Index
 * 全体
