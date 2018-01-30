@@ -6,7 +6,7 @@
   * [ローカル環境](ローカル環境)
   * [テスト環境](テスト環境)
   * チュートリアル
-    * gitの使い方　
+    * [gitの使い方](gitの使い方)　
     * PythonのHelloWorld
     * DialogFlowのHelloWorld
     * FlaskのHelloWorld　
