@@ -16,17 +16,12 @@
   * Python
   * Flask
   * DialogFlow
-  * 機械学習ライブラリ
+  * 機械学習
   * 自然言語処理
-  * チャットボット開発
+  * チャットボット
+
+## その他
 * プロジェクト管理
   * プロダクトバックログ：[Trello](Trello)
   * WBSガントチャート:[Brabio](Brabio)
-## ツールまとめ
-|ツール名 | 利用用途 | URL |
-----|----|---- 
-| [Trello](https://trello.com/) | プロダクトバックログ、タスクの管理 | xxxxx |
-| [Brabio!](https://brabio.jp/) | 大まかなWBSスケジュール | xxxxx |
-| [GitHub](https://github.com/ppm-clw) | ソース・ドキュメントリポジトリ | xxxxx |
-
 
