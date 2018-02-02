@@ -9,8 +9,8 @@ https://dialogflow.com/
 Agent上でアプリを作成して初期設定する。  
 **「CREATE」ボタンを押すこと！**
 ``` 
-* Agent name:好きな名前を英語で
-* DEFAULT LANGUAGE:ja
+Agent name:好きな名前を英語で
+DEFAULT LANGUAGE:ja
 ``` 
 ![Agent作成](https://github.com/ppm-clw/h2b-dev-wiki/blob/master/img/df_agent.png)
 
