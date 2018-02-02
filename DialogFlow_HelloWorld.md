@@ -8,13 +8,15 @@ https://dialogflow.com/
 ### Agent作成
 Agent上でアプリを作成して初期設定する。  
 **「CREATE」ボタンを押すこと！**
+``` 
 * Agent name:好きな名前を英語で
 * DEFAULT LANGUAGE:ja
-
+``` 
 ![Agent作成](https://github.com/ppm-clw/h2b-dev-wiki/blob/master/img/df_agent.png)
 
 ### Intents作成
 「Create Intenｔs」ボタンから、「User says」、「Text Response」に、質問文、返答文を記入する。 
+* 入力内容
 ``` 
 User says：「こんにちわ。」  
 Text Response：「こんにちわ。今日の天気は晴れです。」  
