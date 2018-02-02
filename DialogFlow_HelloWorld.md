@@ -4,7 +4,7 @@
 Googleアカウントがあれば、、DialogFlowコンソールを利用することができる。  
 https://dialogflow.com/  
 
-## 初級編
+## 初級編　
 ### Agent作成
 AgentボタンからAgentを作成して初期設定する。  
 **「CREATE」ボタンを押すこと！**
@@ -51,13 +51,12 @@ Enter reference value : 東京
 Enter synonym : 東京、東京都、サウス、サウスタワー
 ```
 Intentに戻り、UseSayの単語「東京」をダブルクリックして、「@Region」を指定する。（色がかわる）
+![Entityの指定](https://github.com/ppm-clw/h2b-dev-wiki/blob/master/img/df_usesay_entity.png)
 
 Text responseに、以下を指定することで、回答も動的することができる。
 ```
 今日の $Region.original の天気は晴れです。
 ```
-
-
 
 ## 上級編
 FullFillment（WebFook）を利用して、外部サーバから値を取得して動的に会話をさせる。
