@@ -6,7 +6,7 @@ https://dialogflow.com/
 
 ## 初級編
 ### Agent作成
-Agent上でアプリを作成して初期設定する。
+Agent上でアプリを作成して初期設定する。  
 **「CREATE」ボタンを押すこと！**
 * Agent name:好きな名前を英語で
 * DEFAULT LANGUAGE:jp
