@@ -6,7 +6,11 @@ https://dialogflow.com/
 
 ## 初級編
 ### Agent作成
-Agent上でアプリを作成する。
+Agent上でアプリを作成して初期設定する。
+**「CREATE」ボタンを押すこと！**
+* Agent name:好きな名前を英語で
+* DEFAULT LANGUAGE:jp
+
 ![Agent作成](https://github.com/ppm-clw/h2b-dev-wiki/blob/master/img/df_agent.png)
 
 ### Intents作成
