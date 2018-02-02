@@ -7,7 +7,7 @@ https://dialogflow.com/
 ## 初級編
 ### Agent作成
 Agent上でアプリを作成する。
-![Agent作成](wiki/img/df_agent.png)
+![Agent作成](https://github.com/ppm-clw/h2b-dev-wiki/blob/master/img/df_agent.png)
 
 ### Intents作成
 「Create Intenｔs」ボタンから、「User says」、「Text Response」に、質問文、返答文を記入する。 
