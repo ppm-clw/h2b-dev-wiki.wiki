@@ -1,4 +1,7 @@
 # gitの使い方
+## サルでもわかるGit入門
+https://backlog.com/ja/git-tutorial/
+
 ## GithubへのPush方法
 #### 1. ローカルリポジトリ作成（init）
 sampleというフォルダを作成して、gitリポジトリを作成する
