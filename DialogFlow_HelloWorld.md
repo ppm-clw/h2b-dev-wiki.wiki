@@ -5,6 +5,10 @@ Googleアカウントがあれば、、DialogFlowコンソールを利用する�
 https://dialogflow.com/  
 
 ## 初級編
+### Agent作成
+Agent上でアプリを作成する。
+![Agent作成](wiki/img/df_agent.png)
+
 ### Intents作成
 「Create Intenｔs」ボタンから、「User says」、「Text Response」に、質問文、返答文を記入する。 
 ``` 
