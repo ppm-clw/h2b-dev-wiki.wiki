@@ -6,7 +6,7 @@ https://dialogflow.com/
 
 ## 初級編
 ### Agent作成
-Agent上でアプリを作成して初期設定する。  
+AgentボタンからAgentを作成して初期設定する。  
 **「CREATE」ボタンを押すこと！**
 ``` 
 Agent name:好きな名前を英語で
@@ -42,6 +42,21 @@ U:今日のサウス周辺の天気は？
 D:サウス周辺の天気は、晴れです。
 ```
 この場合、Entityを使い、用語を定義してマッピングすることができます。  
+右上のEntityボタンから、
+![Entity作成](https://github.com/ppm-clw/h2b-dev-wiki/blob/master/img/df_entity.png)
+例えば、以下のように指定することで、「reference value」=「synonym」として認識する。  
+```
+Entity　name : Region
+Enter reference value : 東京
+Enter synonym : 東京、東京都、サウス、サウスタワー
+```
+Intentに戻り、UseSayの単語「東京」をダブルクリックして、「@Region」を指定する。（色がかわる）
+
+Text responseに、以下を指定することで、回答も動的することができる。
+```
+今日の $Region.original の天気は晴れです。
+```
+
 
 
 ## 上級編
