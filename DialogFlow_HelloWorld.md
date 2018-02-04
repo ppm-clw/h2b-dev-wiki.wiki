@@ -64,7 +64,19 @@ D:サウスの天気は、晴れです。
 ```
 
 ## 上級編 : 外部のデータを取得して会話を少し動的
-FullFillment（WebFook）を利用して、外部サーバから値を取得して動的に会話をさせる。
+FullFillment（WebFook）を利用して、外部サーバから値を取得して動的に会話をさせる。  
+
+* サンプルコード：楽天APIで商品ランキングを言わせてる  
+https://github.com/ppm-clw/ecmall-item-search-api-sample  
+
+* 会話シナリオ  
+```
+U:楽天の商品ランキング1位はなんですか？　　
+D:現在の楽天商品ランキング1位は、「モンスターハンター：ワールド（通常版） カプコン」です。　　
+```
+
+![Fullfilment作成](https://github.com/ppm-clw/h2b-dev-wiki/blob/master/img/df_fullfilment2.png)
+
 
 
 
