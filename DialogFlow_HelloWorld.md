@@ -66,7 +66,7 @@ D:サウスの天気は、晴れです。
 ## 上級編 : 外部のデータを取得して会話を少し動的
 FullFillment（WebFook）を利用して、外部サーバから値を取得して動的に会話をさせる。  
 
-* サンプルコード：楽天APIで商品ランキングを言わせる
+* サンプルコード：楽天APIで商品ランキングを言わせる  
 https://github.com/ppm-clw/ecmall-item-search-api-sample  
 
 * 会話シナリオ  
