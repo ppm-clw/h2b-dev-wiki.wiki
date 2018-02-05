@@ -4,7 +4,7 @@
 Googleアカウントがあれば、、DialogFlowコンソールを利用することができる。  
 https://dialogflow.com/  
 
-## 初級編　: 会話文を静的なケース
+## 初級編　: 会話文が静的なケース
 ### Agent作成
 AgentボタンからAgentを作成して初期設定する。  
 **「CREATE」ボタンを押すこと！**
@@ -77,6 +77,7 @@ D:現在の楽天商品ランキング1位は、「モンスターハンター�
 
 ![Fullfilment作成](https://github.com/ppm-clw/h2b-dev-wiki/blob/master/img/df_fullfilment2.png)
 
+Flaskを起動後にngrokを起動して、URLを指定して、”Save”する。  
 
 
 
