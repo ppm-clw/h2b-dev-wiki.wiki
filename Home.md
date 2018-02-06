@@ -12,7 +12,7 @@
     * [Flask](Flask_HelloWorld)
     * [DialogFlow](DialogFlow_HelloWorld)
 * 開発ノウハウ
-  * Python
+  * [Python](Python)
   * Flask
   * DialogFlow
   * 機械学習
