@@ -1,4 +1,5 @@
 
-## PythonでGET/POST送信する方法
-http://takuya-1st.hatenablog.jp/entry/2017/03/08/021706
+## urllib パッケージを使ってインターネット上のリソースを取得するには(Doc)
+https://docs.python.jp/3/howto/urllib2.html
+
 
