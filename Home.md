@@ -15,7 +15,7 @@
     * [DialogFlow](DialogFlow_HelloWorld)
 * 開発ノウハウ
   * [Python](Python)
-  * Flask
+  * [Flask](Flask)
   * DialogFlow
   * 機械学習
   * 自然言語処理
