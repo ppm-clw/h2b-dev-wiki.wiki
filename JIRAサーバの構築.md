@@ -1,3 +1,29 @@
 
 # MySqlインストール
 https://qiita.com/ozawan/items/648bdc146041ceb2e390
+
+```
+[root@tk2-257-38248 tmp]# ./atlassian-jira-software-7.9.1-x64.bin
+Unpacking JRE ...
+Starting Installer ...
+May 03, 2018 7:59:24 PM java.util.prefs.FileSystemPreferences$1 run
+INFO: Created user preferences directory.
+May 03, 2018 7:59:24 PM java.util.prefs.FileSystemPreferences$2 run
+INFO: Created system preferences directory in java.home.
+
+This will install JIRA Software 7.9.1 on your computer.
+OK [o, Enter], Cancel [c]
+o
+Choose the appropriate installation or upgrade option.
+Please choose one of the following:
+Express Install (use default settings) [1], Custom Install (recommended for advanced users) [2, Enter], Upgrade an existing JIRA installation [3]
+1
+Details on where JIRA Software will be installed and the settings that will be used.
+Installation Directory: /opt/atlassian/jira
+Home Directory: /var/atlassian/application-data/jira
+HTTP Port: 8080
+RMI Port: 8005
+Install as service: Yes
+Install [i, Enter], Exit [e]
+i
+```
