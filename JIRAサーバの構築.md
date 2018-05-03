@@ -2,8 +2,8 @@
 # MySqlインストール
 https://qiita.com/ozawan/items/648bdc146041ceb2e390
 
+### JIRAインストール
 ```
-[root@tk2-257-38248 tmp]# ./atlassian-jira-software-7.9.1-x64.bin
 Unpacking JRE ...
 Starting Installer ...
 May 03, 2018 7:59:24 PM java.util.prefs.FileSystemPreferences$1 run
@@ -26,4 +26,22 @@ RMI Port: 8005
 Install as service: Yes
 Install [i, Enter], Exit [e]
 i
+
+Extracting files ...
+
+
+Please wait a few moments while JIRA Software is configured.
+Installation of JIRA Software 7.9.1 is complete
+Start JIRA Software 7.9.1 now?
+Yes [y, Enter], No [n]
+y
+
+Please wait a few moments while JIRA Software starts up.
+Launching JIRA Software ...
+Installation of JIRA Software 7.9.1 is complete
+Your installation of JIRA Software 7.9.1 is now ready and can be accessed
+via your browser.
+
+JIRA Software 7.9.1 can be accessed at http://localhost:8080
+Finishing installation ...
 ```
