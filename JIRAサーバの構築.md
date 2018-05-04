@@ -1,7 +1,7 @@
+全体として以下を参考にしました。
 
-全体として以下を参考にした  
-https://www.ricksoft.jp/document/pages/viewpage.action?pageId=177995893#JIRA7.1%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%EF%BC%88Linux%EF%BC%89-1.JIRA%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89  
-https://qiita.com/saitoxu/items/a8b0dfd61a0c359959c0 
+* [JIRA 7.1 のインストール(Linux)](https://www.ricksoft.jp/document/pages/viewpage.action?pageId=177995893#JIRA7.1%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%EF%BC%88Linux%EF%BC%89-1.JIRA%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)
+* [CentOSへのJIRA7インストール手順（プロキシにnginxを使うバージョン）](https://qiita.com/saitoxu/items/a8b0dfd61a0c359959c0)
 
 ### 1. MySQLインストール
 MySQLの最新版をyumからインストールする。  
