@@ -82,6 +82,23 @@ Cannot load connection class because of underlying exception: com.mysql.cj.core.
 ```
 https://community.atlassian.com/t5/Jira-questions/Error-connecting-to-database/qaq-p/602655
 
+### 5.サーバ高速化
+サーバスペックによっては、かなりメモリを利用する。　　
+WEB　サーバでZIP圧縮することで、体感ではかなり早くなる。  
+以下を追記する。
+* /etc/nginx/nginx.conf
+```java
+    gzip on;
+    gzip_static on;
+    gzip_disable "msie6";
+    gzip_min_length 1000;
+    gzip_vary on;
+    gzip_proxied expired no-cache no-store private auth;
+    gzip_comp_level 9;
+    gzip_http_version 1.1;
+    gzip_types text/plain text/css image/png image/gif image/jpeg application/x-javascript text/xml application/xml application/xml+rss text/javascript;
+```
+
 
 ### 参考
 ##### JIRAインストールLog
