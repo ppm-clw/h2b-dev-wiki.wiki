@@ -21,7 +21,60 @@ https://qiita.com/ozawan/items/648bdc146041ceb2e390
 
 ### 3. Nginx設定
 
+* jira.conf
+```java
+upstream jira {
+    server 127.0.0.1:8080;
+}
+
+server {
+    location ~ /jira {
+        root /opt/atlassian/jira;
+        if (-f $request_filename) {
+            break;
+        }
+
+        proxy_read_timeout 300;
+        proxy_connect_timeout 300;
+        proxy_redirect     off;
+
+        proxy_set_header   X-Forwarded-Proto $scheme;
+        proxy_set_header   Host              $http_host;
+        proxy_set_header   X-Real-IP         $remote_addr;
+        proxy_set_header   X-Forwarded-For   $proxy_add_x_forwarded_for;
+        proxy_set_header   Host $host;
+
+        proxy_pass         http://jira;
+
+        access_log  /var/log/nginx/jira_access.log;
+        error_log   /var/log/nginx/jira_error.log;
+    }
+}
+```
+
+
+* /opt/atlassian/jira/conf/server.xml
+```java
+<?xml version="1.0" encoding="utf-8"?>
+<Server port="8005" shutdown="SHUTDOWN">
+    <Service name="Catalina">
+        <!-- ... -->
+        <Engine name="Catalina" defaultHost="localhost">
+            <Host name="localhost" appBase="webapps" unpackWARs="true" autoDeploy="true">
+                <!-- pathを""から"/jira"に変更 -->
+                <Context path="/jira" docBase="${catalina.home}/atlassian-jira" reloadable="false" useHttpOnly="true">
+                    <!-- ... -->
+                </Context>
+            </Host>
+        </Engine>
+    </Service>
+</Server>
+```
+
 ### 4. JIRA設定
+http://localhost/jiraから初期設定を行う。
+※事前にアトラシアンのアカウントは必要となります。
+
 
 ```
 Error connecting to database
