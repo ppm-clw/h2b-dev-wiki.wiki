@@ -1,6 +1,27 @@
 
-# MySqlインストール
+全体として以下を参考にした  
+https://qiita.com/saitoxu/items/a8b0dfd61a0c359959c0 
+
+### 1. MySQLインストール
+MySQLの最新版をyumからインストールする。  
 https://qiita.com/ozawan/items/648bdc146041ceb2e390
+ 
+#### インストール時のトラブルシューティング
+以下を参考に解決。
+* コマンド発行時のSocketエラー
+  * https://qiita.com/kanohisa/items/564035efd74d9c75bdcb
+* ROOTユーザのパスワード強度
+  * http://www.goofoo.jp/2011/11/1457
+
+
+
+### 2. JIRAインストール
+
+### 3. Nginx設定
+
+### 4. JIRA設定
+
+
 
 ### JIRAインストール
 ```
