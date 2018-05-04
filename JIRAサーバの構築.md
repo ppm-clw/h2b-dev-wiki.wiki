@@ -84,8 +84,8 @@ https://community.atlassian.com/t5/Jira-questions/Error-connecting-to-database/q
 
 ### 5.サーバ高速化
 サーバスペックによっては、かなりメモリを利用する。　　
-WEB　サーバでZIP圧縮することで、体感ではかなり早くなる。  
-以下を追記する。
+WEB　サーバでZIP圧縮することで、体感ではかなり早くなる。　　
+以下を追記する。　　
 * /etc/nginx/nginx.conf
 ```java
     gzip on;
