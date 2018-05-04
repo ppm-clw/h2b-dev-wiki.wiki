@@ -83,7 +83,8 @@ Cannot load connection class because of underlying exception: com.mysql.cj.core.
 https://community.atlassian.com/t5/Jira-questions/Error-connecting-to-database/qaq-p/602655
 
 
-### JIRAインストール
+### 参考
+##### JIRAインストールLog
 ```
 Unpacking JRE ...
 Starting Installer ...
