@@ -72,7 +72,7 @@ server {
 ```
 
 ### 4. JIRA設定
-http://localhost/jiraから初期設定を行う。
+```http://localhost/jira```から初期設定を行う。  
 ※事前にアトラシアンのアカウントは必要となります。
 
 
