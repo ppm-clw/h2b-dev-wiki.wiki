@@ -1,7 +1,7 @@
 
 
 ##### 参考：インストールLog
-```
+```java
 Unpacking JRE ...
 Starting Installer ...
 May 05, 2018 12:07:10 AM java.util.prefs.FileSystemPreferences$2 run
