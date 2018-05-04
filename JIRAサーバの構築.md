@@ -10,9 +10,10 @@ https://qiita.com/ozawan/items/648bdc146041ceb2e390
 以下を参考に解決。
 * コマンド発行時のSocketエラー
   * https://qiita.com/kanohisa/items/564035efd74d9c75bdcb
-* ROOTユーザのパスワード強度
+* ROOTユーザのパスワード変更
   * http://www.goofoo.jp/2011/11/1457
-
+* パスワード強度の変更
+  * http://music431permemo.blogspot.jp/2016/01/mysql.html
 
 
 ### 2. JIRAインストール
