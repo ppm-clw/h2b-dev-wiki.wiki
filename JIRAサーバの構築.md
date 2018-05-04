@@ -82,10 +82,11 @@ Cannot load connection class because of underlying exception: com.mysql.cj.core.
 ```
 https://community.atlassian.com/t5/Jira-questions/Error-connecting-to-database/qaq-p/602655
 
-### 5.サーバ高速化
-サーバスペックによっては、かなりメモリを利用する。　　
-WEB　サーバでZIP圧縮することで、体感ではかなり早くなる。　　
+### 4. WEBサーバ高速化
+サーバスペックによっては、かなりメモリを利用する。WEB　サーバでZIP圧縮することで、体感ではかなり早くなる。　　
+https://14code.com/blog/20150117_1006/
 以下を追記する。　　
+
 * /etc/nginx/nginx.conf
 ```java
     gzip on;
