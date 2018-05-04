@@ -22,6 +22,11 @@ https://qiita.com/ozawan/items/648bdc146041ceb2e390
 
 ### 4. JIRA設定
 
+```
+Error connecting to database
+Cannot load connection class because of underlying exception: com.mysql.cj.core.exceptions.WrongArgumentException: Malformed database URL, failed to parse the connection string near '=InnoDB'.
+```
+https://community.atlassian.com/t5/Jira-questions/Error-connecting-to-database/qaq-p/602655
 
 
 ### JIRAインストール
