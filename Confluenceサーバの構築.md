@@ -16,7 +16,8 @@
 ### 2. Confluenceインストール
 
 ```java
-wget https://www.atlassian.com/software/confluence/downloads/binary/atlassian-confluence-6.8.2-x64.bin
+# wget https://www.atlassian.com/software/confluence/downloads/binary/atlassian-confluence-6.8.2-x64.bin
+# ./atlassian-confluence-6.8.2-x64.bin
 ```
 
 
