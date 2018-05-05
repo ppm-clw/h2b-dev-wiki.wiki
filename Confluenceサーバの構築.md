@@ -1,7 +1,7 @@
 
 ### 参考サイト
 * [Confluence 6.X(Linux)](https://www.ricksoft.jp/document/pages/viewpage.action?pageId=202408477)
-* [JIRAとConfluenceのインストール](https://14code.com/blog/20141120_892/)
+* [JIRAとConfluenceをCentOS6にインストール](https://14code.com/blog/20141120_892/)
 
 ### 1. MySQLインストール
 
