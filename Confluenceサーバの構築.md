@@ -5,7 +5,7 @@
 
 ### 1. MySQLのDB作成
 
-```
+```sql
 # mysql -u root -p
 > create database confluence default character set utf8;
 > grant all privileges on confluence.* to confluence@localhost identified by 'confluence';
