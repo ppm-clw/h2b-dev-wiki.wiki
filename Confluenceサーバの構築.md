@@ -3,7 +3,15 @@
 * [Confluence 6.X(Linux)](https://www.ricksoft.jp/document/pages/viewpage.action?pageId=202408477)
 * [JIRAとConfluenceをCentOS6にインストール](https://14code.com/blog/20141120_892/)
 
-### 1. MySQLインストール
+### 1. MySQLのDB作成
+
+```
+# mysql -u root -p
+> create database confluence default character set utf8;
+> grant all privileges on confluence.* to confluence@localhost identified by 'confluence';
+> flush privileges;
+> exit
+```
 
 ### 2. Confluenceインストール
 
