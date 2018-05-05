@@ -19,6 +19,9 @@ https://qiita.com/ozawan/items/648bdc146041ceb2e390
 
 ### 2. JIRAインストール
 
+```java
+wget https://www.atlassian.com/software/jira/downloads/binary/atlassian-jira-software-7.9.1-x64.bin
+```
 ### 3. Nginx設定
 
 * jira.conf
