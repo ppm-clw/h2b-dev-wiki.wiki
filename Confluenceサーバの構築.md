@@ -20,6 +20,65 @@
 # ./atlassian-confluence-6.8.2-x64.bin
 ```
 
+### 3. Nginxの設定
+* jira.conf
+```java
+upstream jira {
+    server 127.0.0.1:8080;
+}
+
+upstream confluence {
+    server 127.0.0.1:8090;
+}
+
+server {
+
+   listen       80;
+   server_name  localhost;
+
+   location ~ /jira {
+        root /opt/atlassian/jira;
+        if (-f $request_filename) {
+            break;
+        }
+
+        proxy_read_timeout 480;
+        proxy_connect_timeout 480;
+        proxy_redirect     off;
+
+        proxy_set_header   X-Forwarded-Proto $scheme;
+        proxy_set_header   Host              $http_host;
+        proxy_set_header   X-Real-IP         $remote_addr;
+        proxy_set_header   X-Forwarded-For   $proxy_add_x_forwarded_for;
+        proxy_set_header   Host $host;
+
+        proxy_pass         http://jira;
+
+        access_log  /var/log/nginx/jira_access.log;
+        error_log   /var/log/nginx/jira_error.log;
+    }
+
+    location ~ /confluence {
+        root /opt/atlassian/confluence;
+
+        if (-f $request_filename) {
+            break;
+        }
+        proxy_set_header   X-Forwarded-Proto $scheme;
+        proxy_set_header   Host              $http_host;
+        proxy_set_header   X-Real-IP         $remote_addr;
+        proxy_set_header   X-Forwarded-For   $proxy_add_x_forwarded_for;
+        proxy_set_header   Host $host;
+        proxy_pass         http://confluence;
+
+        access_log  /var/log/nginx/confluence_access.log;
+        error_log   /var/log/nginx/confluence_error.log;
+
+    }
+}
+
+```
+
 
 ##### 参考：インストールLog
 ```java
