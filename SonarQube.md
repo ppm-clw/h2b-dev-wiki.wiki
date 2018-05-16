@@ -63,5 +63,12 @@ INFO: ------------------------------------------------------------------------
 ```
 
 
+### Sonar-Runnerの起動
+ソースコードのフォルダに移動して以下を実行
+```
+cd /root/src/r2-app-master/cck-common
+sh /usr/local/sonar-runner/bin/sonar-runner
+```
+
 
 
