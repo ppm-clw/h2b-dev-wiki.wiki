@@ -21,6 +21,47 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.172-b11, mixed mode)
 ### 日本語化
 https://www.monotalk.xyz/blog/install-SonarQube-on-El-Capitan/
 
+###　Runner後のエラー
+```
+9:58:21.929 INFO  - 256/256 source files have been analyzed
+19:58:21.929 INFO  - Java Main Files AST scan done: 60520 ms
+19:58:21.930 WARN  - Java bytecode has not been made available to the analyzer. The org.sonar.java.bytecode.visitor.DependenciesVisitor@124d7578, org.sonar.java.checks.unused.UnusedPrivateMethodCheck@19ee1ae6 are disabled.
+19:58:21.930 INFO  - Java Test Files AST scan...
+19:58:21.930 INFO  - 0 source files to be analyzed
+19:58:21.933 INFO  - Java Test Files AST scan done: 3 ms
+19:58:21.933 INFO  - Sensor JavaSquidSensor (done) | time=62391ms
+19:58:21.933 INFO  - Sensor Lines Sensor
+19:58:21.944 INFO  - 0/0 source files have been analyzed
+19:58:21.979 INFO  - Sensor Lines Sensor (done) | time=46ms
+19:58:21.979 INFO  - Sensor SurefireSensor
+19:58:21.982 INFO  - parsing /root/src/r2-app-master/cck-common/target/surefire-reports
+19:58:21.982 INFO  - Sensor SurefireSensor (done) | time=3ms
+19:58:21.982 INFO  - Sensor SCM Sensor
+19:58:21.982 INFO  - No SCM system was detected. You can use the 'sonar.scm.provider' property to explicitly specify it.
+19:58:21.982 INFO  - Sensor SCM Sensor (done) | time=0ms
+19:58:21.983 INFO  - Sensor Zero Coverage Sensor
+19:58:22.694 INFO  - Sensor Zero Coverage Sensor (done) | time=708ms
+19:58:22.694 INFO  - Sensor Code Colorizer Sensor
+19:58:22.704 INFO  - Sensor Code Colorizer Sensor (done) | time=10ms
+19:58:22.704 INFO  - Sensor CPD Block Indexer
+19:58:22.704 INFO  - JavaCpdBlockIndexer is used for java
+19:58:23.699 INFO  - Sensor CPD Block Indexer (done) | time=995ms
+19:58:23.781 INFO  - Calculating CPD for 204 files
+19:58:24.000 INFO  - CPD calculation finished
+19:58:25.054 INFO  - Analysis report generated in 947ms, dir size=3 MB
+19:58:26.155 INFO  - Analysis reports compressed in 1101ms, zip size=1 MB
+19:58:28.030 INFO  - Analysis report uploaded in 1875ms
+19:58:28.032 INFO  - ANALYSIS SUCCESSFUL, you can browse http://10.15.2.60:9000/dashboard/index/jp.cocokarada:cck-common
+19:58:28.033 INFO  - Note that you will be able to access the updated dashboard once the server has processed the submitted analysis report
+19:58:28.039 INFO  - More about the report processing at http://10.15.2.60:9000/api/ce/task?id=AWNomeuOBt748pi6S3N3
+INFO: ------------------------------------------------------------------------
+INFO: EXECUTION SUCCESS
+INFO: ------------------------------------------------------------------------
+Total time: 1:19.215s
+Final Memory: 9M/195M
+INFO: ------------------------------------------------------------------------
+```
+
 
 
 
