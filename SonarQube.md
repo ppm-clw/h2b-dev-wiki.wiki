@@ -18,4 +18,9 @@ Java(TM) SE Runtime Environment (build 1.8.0_172-b11)
 Java HotSpot(TM) 64-Bit Server VM (build 25.172-b11, mixed mode)
 ```
 
+### 日本語化
+https://www.monotalk.xyz/blog/install-SonarQube-on-El-Capitan/
+
+
+
 
