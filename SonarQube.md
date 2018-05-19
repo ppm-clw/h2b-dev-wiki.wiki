@@ -61,8 +61,12 @@ SonarQubeサーバのMemoryが足らない可能性があるので、JavaOPTSに
 cd /root/src/r2-app-master/cck-common
 sh /usr/local/sonar-runner/bin/sonar-runner
 ```
-###　Runner実行時のログ
+
+### エラー改善・チューニング集
+
+##### Runnerの実行ログ
 解析自体は成功してる？そのあとのデータ転送でコケている。
+
 ```
 9:58:21.929 INFO  - 256/256 source files have been analyzed
 19:58:21.929 INFO  - Java Main Files AST scan done: 60520 ms
@@ -102,11 +106,7 @@ Total time: 1:19.215s
 Final Memory: 9M/195M
 INFO: ------------------------------------------------------------------------
 ```
-
-
-
-
-### Runner実行後のSonarサーバ側エラー
+##### Runner実行後のSonarサーバ側エラー
 
 ```
 2018.05.16 22:03:27 INFO  [o.s.s.c.t.CeWorkerCallableImpl] Execute task | project=jp.cocokarada:cck-common | type=REPORT | id=AWNpDFQWZIRuC0PV-51Z | submitter=admin
