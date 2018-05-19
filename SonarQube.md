@@ -162,6 +162,10 @@ sh /usr/local/sonar-runner/bin/sonar-runner
 ```
 
 ### エラー改善・チューニング集
+##### 事象
+Runnerの静的解析完了後にSonarQubeに転送されDB登録がされるがそこでエラー。  
+エラー内容から、iBytisのinsert時にDB文字コードでエラーとなっている？？  
+MySQLのデータベース・テーブルを「utf8」→「utf8mb4」に変換が必要そう。  
 
 ##### mysqlの対応
 * [UTF-8 エンコードされた絵文字を MySQL / JDBC で取り扱うには？　　](http://blog.k11i.biz/2012/11/utf-8-mysql-jdbc.html)
@@ -170,7 +174,6 @@ sh /usr/local/sonar-runner/bin/sonar-runner
 
 ##### Runnerの実行ログ
 解析自体は成功してる？そのあとのデータ転送でコケている。
-
 ```
 9:58:21.929 INFO  - 256/256 source files have been analyzed
 19:58:21.929 INFO  - Java Main Files AST scan done: 60520 ms
