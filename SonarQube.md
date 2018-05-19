@@ -2,6 +2,7 @@
 * SonarQubeインストール
   * [centos6.xにsonarqubeをインストール](http://m-shige1979.hatenablog.com/entry/2016/01/07/080000)
   * [CentOS7にSonarQubeをインストールしアクセス確認まで](http://kenzo0107.hatenablog.com/entry/2016/05/19/192058)
+  * [SonarQubeインストール（Windows）](http://daipresents.com/2016/sonnarqube/)
 * SonarQube設定・チューニング
   * [Analysis Parameters](https://docs.sonarqube.org/display/SONAR/Analysis+Parameters)
 
