@@ -92,7 +92,7 @@ sonar.jdbc.password=sonar
 # Only the bundled driver is supported. It can not be changed.
 sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
 ```
-* SonarQubeの日本語化
+* SonarQubeの日本語化  
 https://www.monotalk.xyz/blog/install-SonarQube-on-El-Capitan/
 
 * SonarQubeの起動
