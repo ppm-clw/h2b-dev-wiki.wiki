@@ -107,4 +107,127 @@ INFO: ------------------------------------------------------------------------
 
 
 
+```
+2018.05.16 22:03:27 INFO  [o.s.s.c.t.CeWorkerCallableImpl] Execute task | project=jp.cocokarada:cck-common | type=REPORT | id=AWNpDFQWZIRuC0PV-51Z | submitter=admin
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.ExtractReportStep] Analysis report extracted | compressedSize=1 MB
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.ComputationStepExecutor] Extract report | time=308ms
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep] SonarQube plugins:
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - C# 5.0 (csharp)
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - Java 3.13.1 (java)
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - Git 1.2 (scmgit)
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - SVN 1.3 (scmsvn)
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - JavaScript 2.11 (javascript)
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - Japanese Pack 1.4-SNAPSHOT (l10nja)
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep] Global properties:
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.core.id=20180516220004
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.core.startTime=2018-05-16T22:00:04+0900
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.core.version=5.6
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.permission.template.default=default_template
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.qualitygate=1
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep] Settings for module: jp.cocokarada:cck-common
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.dotnet.key.generation.strategy=safe
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.host.url=http://10.15.2.60:9000
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.jdbc.password=******
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&amp;characterEncoding=utf8mb4
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.jdbc.username=sonar
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.language=java
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.login=******
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.password=******
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.projectBaseDir=/root/src/r2-app-master/cck-common/.
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.projectKey=jp.cocokarada:cck-common
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.projectName=R2-APP-COMMON
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.projectVersion=3.5.3
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.sourceEncoding=UTF-8
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.sources=src
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.LogScannerContextStep]   - sonar.working.directory=/root/src/r2-app-master/cck-common/./.sonar
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.ComputationStepExecutor] Log scanner context | time=10ms
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.ComputationStepExecutor] Load analysis metadata | time=193ms
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.ComputationStepExecutor] Build tree of components | time=462ms
+2018.05.16 22:03:28 INFO  [o.s.s.c.s.ComputationStepExecutor] Validate project | time=17ms
+2018.05.16 22:03:29 INFO  [o.s.s.c.s.ComputationStepExecutor] Load quality profiles | time=462ms
+2018.05.16 22:03:29 INFO  [o.s.s.c.s.ComputationStepExecutor] Load Quality gate | time=17ms
+2018.05.16 22:03:29 INFO  [o.s.s.c.s.ComputationStepExecutor] Load differential periods | time=43ms
+2018.05.16 22:03:29 INFO  [o.s.s.c.s.ComputationStepExecutor] Load inner file and in project duplications | time=79ms
+2018.05.16 22:03:29 INFO  [o.s.s.c.d.CrossProjectDuplicationStatusHolderImpl] Cross project duplication is disabled because it's disabled in the analysis report
+2018.05.16 22:03:29 INFO  [o.s.s.c.s.ComputationStepExecutor] Compute cross project duplications | time=0ms
+2018.05.16 22:03:29 INFO  [o.s.s.c.s.ComputationStepExecutor] Compute size measures | time=363ms
+2018.05.16 22:03:29 INFO  [o.s.s.c.s.ComputationStepExecutor] Compute new coverage | time=135ms
+2018.05.16 22:03:30 INFO  [o.s.s.c.s.ComputationStepExecutor] Compute coverage measures | time=35ms
+2018.05.16 22:03:30 INFO  [o.s.s.c.s.ComputationStepExecutor] Compute comment measures | time=63ms
+2018.05.16 22:03:31 INFO  [o.s.s.c.s.ComputationStepExecutor] Copy custom measures | time=1015ms
+2018.05.16 22:03:31 INFO  [o.s.s.c.s.ComputationStepExecutor] Compute duplication measures | time=213ms
+2018.05.16 22:03:31 INFO  [o.s.s.c.s.ComputationStepExecutor] Compute duplication data measures | time=141ms
+2018.05.16 22:03:31 INFO  [o.s.s.c.s.ComputationStepExecutor] Compute language distribution | time=219ms
+2018.05.16 22:03:31 INFO  [o.s.s.c.s.ComputationStepExecutor] Compute test measures | time=17ms
+2018.05.16 22:03:32 INFO  [o.s.s.c.s.ComputationStepExecutor] Compute complexity measures | time=538ms
+2018.05.16 22:03:32 INFO  [o.s.s.c.s.ComputationStepExecutor] Load measure computers | time=7ms
+2018.05.16 22:03:37 INFO  [o.s.s.c.s.ExecuteVisitorsStep]   Execution time for each component visitor:
+2018.05.16 22:03:37 INFO  [o.s.s.c.s.ExecuteVisitorsStep]   - LoadComponentUuidsHavingOpenIssuesVisitor | time=16ms
+2018.05.16 22:03:37 INFO  [o.s.s.c.s.ExecuteVisitorsStep]   - IntegrateIssuesVisitor | time=4757ms
+2018.05.16 22:03:37 INFO  [o.s.s.c.s.ExecuteVisitorsStep]   - CloseIssuesOnRemovedComponentsVisitor | time=0ms
+2018.05.16 22:03:37 INFO  [o.s.s.c.s.ExecuteVisitorsStep]   - QualityModelMeasuresVisitor | time=69ms
+2018.05.16 22:03:37 INFO  [o.s.s.c.s.ExecuteVisitorsStep]   - NewQualityModelMeasuresVisitor | time=15ms
+2018.05.16 22:03:37 INFO  [o.s.s.c.s.ExecuteVisitorsStep]   - LastCommitVisitor | time=1ms
+2018.05.16 22:03:37 INFO  [o.s.s.c.s.ExecuteVisitorsStep]   - MeasureComputersVisitor | time=7ms
+2018.05.16 22:03:37 INFO  [o.s.s.c.s.ComputationStepExecutor] Execute component visitors | time=4916ms
+2018.05.16 22:03:37 INFO  [o.s.s.c.s.ComputationStepExecutor] Compute measure variations | time=311ms
+2018.05.16 22:03:37 INFO  [o.s.s.c.s.ComputationStepExecutor] Compute Quality Gate measures | time=67ms
+2018.05.16 22:03:37 INFO  [o.s.s.c.s.ComputationStepExecutor] Compute Quality profile measures | time=16ms
+2018.05.16 22:03:37 INFO  [o.s.s.c.s.ComputationStepExecutor] Generate Quality profile events | time=4ms
+2018.05.16 22:03:37 INFO  [o.s.s.c.s.ComputationStepExecutor] Generate Quality gate events | time=12ms
+2018.05.16 22:03:37 INFO  [o.s.s.c.s.ComputationStepExecutor] Persist components | time=74ms
+2018.05.16 22:03:38 INFO  [o.s.s.c.s.ComputationStepExecutor] Persist snapshots | time=300ms
+2018.05.16 22:03:40 INFO  [o.s.s.c.s.ComputationStepExecutor] Persist measures | time=2294ms
+2018.05.16 22:03:43 ERROR [o.s.s.c.t.CeWorkerCallableImpl] Failed to execute task AWNpDFQWZIRuC0PV-51Z
+org.apache.ibatis.exceptions.PersistenceException: 
+### Error flushing statements.  Cause: org.apache.ibatis.executor.BatchExecutorException: org.sonar.db.issue.IssueMapper.insert (batch index #1) failed. Cause: java.sql.BatchUpdateException: Incorrect string value: '\xF0\xA0\x80\x8B\xF0\xA0...' for column 'message' at row 131
+### Cause: org.apache.ibatis.executor.BatchExecutorException: org.sonar.db.issue.IssueMapper.insert (batch index #1) failed. Cause: java.sql.BatchUpdateException: Incorrect string value: '\xF0\xA0\x80\x8B\xF0\xA0...' for column 'message' at row 131
+	at org.apache.ibatis.exceptions.ExceptionFactory.wrapException(ExceptionFactory.java:26) ~[mybatis-3.2.7.jar:3.2.7]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.flushStatements(DefaultSqlSession.java:202) ~[mybatis-3.2.7.jar:3.2.7]
+	at org.sonar.db.DbSession.flushStatements(DbSession.java:151) ~[sonar-db-5.6.jar:na]
+	at org.sonar.db.BatchSession.flushStatements(BatchSession.java:192) ~[sonar-db-5.6.jar:na]
+	at org.sonar.server.computation.step.PersistIssuesStep.execute(PersistIssuesStep.java:86) ~[sonar-server-5.6.jar:na]
+	at org.sonar.server.computation.step.ComputationStepExecutor.executeSteps(ComputationStepExecutor.java:64) ~[sonar-server-5.6.jar:na]
+	at org.sonar.server.computation.step.ComputationStepExecutor.execute(ComputationStepExecutor.java:52) ~[sonar-server-5.6.jar:na]
+	at org.sonar.server.computation.taskprocessor.report.ReportTaskProcessor.process(ReportTaskProcessor.java:75) ~[sonar-server-5.6.jar:na]
+	at org.sonar.server.computation.taskprocessor.CeWorkerCallableImpl.executeTask(CeWorkerCallableImpl.java:81) [sonar-server-5.6.jar:na]
+	at org.sonar.server.computation.taskprocessor.CeWorkerCallableImpl.call(CeWorkerCallableImpl.java:56) [sonar-server-5.6.jar:na]
+	at org.sonar.server.computation.taskprocessor.CeWorkerCallableImpl.call(CeWorkerCallableImpl.java:35) [sonar-server-5.6.jar:na]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) [na:1.8.0_172]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) [na:1.8.0_172]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) [na:1.8.0_172]
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180) [na:1.8.0_172]
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293) [na:1.8.0_172]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149) [na:1.8.0_172]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624) [na:1.8.0_172]
+	at java.lang.Thread.run(Thread.java:748) [na:1.8.0_172]
+Caused by: org.apache.ibatis.executor.BatchExecutorException: org.sonar.db.issue.IssueMapper.insert (batch index #1) failed. Cause: java.sql.BatchUpdateException: Incorrect string value: '\xF0\xA0\x80\x8B\xF0\xA0...' for column 'message' at row 131
+	at org.apache.ibatis.executor.BatchExecutor.doFlushStatements(BatchExecutor.java:127) ~[mybatis-3.2.7.jar:3.2.7]
+	at org.apache.ibatis.executor.BaseExecutor.flushStatements(BaseExecutor.java:114) ~[mybatis-3.2.7.jar:3.2.7]
+	at org.apache.ibatis.executor.BaseExecutor.flushStatements(BaseExecutor.java:109) ~[mybatis-3.2.7.jar:3.2.7]
+	at org.apache.ibatis.executor.CachingExecutor.flushStatements(CachingExecutor.java:100) ~[mybatis-3.2.7.jar:3.2.7]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.flushStatements(DefaultSqlSession.java:200) ~[mybatis-3.2.7.jar:3.2.7]
+	... 17 common frames omitted
+Caused by: java.sql.BatchUpdateException: Incorrect string value: '\xF0\xA0\x80\x8B\xF0\xA0...' for column 'message' at row 131
+	at com.mysql.jdbc.PreparedStatement.executeBatchedInserts(PreparedStatement.java:1607) ~[mysql-connector-java-5.1.35.jar:5.1.35]
+	at com.mysql.jdbc.PreparedStatement.executeBatch(PreparedStatement.java:1272) ~[mysql-connector-java-5.1.35.jar:5.1.35]
+	at org.apache.commons.dbcp.DelegatingStatement.executeBatch(DelegatingStatement.java:297) ~[commons-dbcp-1.4.jar:1.4]
+	at org.apache.commons.dbcp.DelegatingStatement.executeBatch(DelegatingStatement.java:297) ~[commons-dbcp-1.4.jar:1.4]
+	at org.apache.ibatis.executor.BatchExecutor.doFlushStatements(BatchExecutor.java:103) ~[mybatis-3.2.7.jar:3.2.7]
+	... 21 common frames omitted
+Caused by: java.sql.SQLException: Incorrect string value: '\xF0\xA0\x80\x8B\xF0\xA0...' for column 'message' at row 131
+	at com.mysql.jdbc.SQLError.createSQLException(SQLError.java:998) ~[mysql-connector-java-5.1.35.jar:5.1.35]
+	at com.mysql.jdbc.MysqlIO.checkErrorPacket(MysqlIO.java:3835) ~[mysql-connector-java-5.1.35.jar:5.1.35]
+	at com.mysql.jdbc.MysqlIO.checkErrorPacket(MysqlIO.java:3771) ~[mysql-connector-java-5.1.35.jar:5.1.35]
+	at com.mysql.jdbc.MysqlIO.sendCommand(MysqlIO.java:2435) ~[mysql-connector-java-5.1.35.jar:5.1.35]
+	at com.mysql.jdbc.MysqlIO.sqlQueryDirect(MysqlIO.java:2582) ~[mysql-connector-java-5.1.35.jar:5.1.35]
+	at com.mysql.jdbc.ConnectionImpl.execSQL(ConnectionImpl.java:2535) ~[mysql-connector-java-5.1.35.jar:5.1.35]
+	at com.mysql.jdbc.PreparedStatement.executeInternal(PreparedStatement.java:1911) ~[mysql-connector-java-5.1.35.jar:5.1.35]
+	at com.mysql.jdbc.PreparedStatement.executeUpdate(PreparedStatement.java:2145) ~[mysql-connector-java-5.1.35.jar:5.1.35]
+	at com.mysql.jdbc.PreparedStatement.executeUpdate(PreparedStatement.java:2081) ~[mysql-connector-java-5.1.35.jar:5.1.35]
+	at com.mysql.jdbc.PreparedStatement.executeUpdate(PreparedStatement.java:2066) ~[mysql-connector-java-5.1.35.jar:5.1.35]
+	at com.mysql.jdbc.PreparedStatement.executeBatchedInserts(PreparedStatement.java:1568) ~[mysql-connector-java-5.1.35.jar:5.1.35]
+	... 25 common frames omitted
+2018.05.16 22:03:43 ERROR [o.s.s.c.t.CeWorkerCallableImpl] Executed task | project=jp.cocokarada:cck-common | type=REPORT | id=AWNpDFQWZIRuC0PV-51Z | submitter=admin | time=16059ms
+```
 
