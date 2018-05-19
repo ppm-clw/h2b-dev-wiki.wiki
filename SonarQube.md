@@ -106,7 +106,52 @@ sh /usr/local/sonarqube/bin/linux-x86-64/sonar.sh start
 SonarQubeサーバのMemoryが足らない可能性があるので、JavaOPTSに設定して確保領域を上げる。
 * [How to avoid "GC overhead limit exceeded"?](http://danlec.com/st4k#questions/47175656)
 
-### Sonar-Runnerの起動
+### SonarQubeScanner
+ソースコードを解析して結果をサーバに転送するツール。 
+* インストール
+``` 
+wget http://repo1.maven.org/maven2/org/codehaus/sonar/runner/sonar-runner-dist/2.4/sonar-runner-dist-2.4.zip
+unzip sonar-runner-dist-2.4.zip
+```
+* 配備・設定
+```
+sudo mv sonar-runner-2.4 /usr/local/sonar-runner
+sudo echo 'export PATH="/usr/local/sonar-runner/bin:$PATH"' >> ~/.bash_profile
+source  ~/.bash_profile
+```
+* sonar-runner.properties
+```
+#Configure here general information about the environment, such as SonarQube DB details for example
+#No information about specific project should appear here
+
+#----- Default SonarQube server
+sonar.host.url=http://192.168.33.10:9000
+
+#----- PostgreSQL
+#sonar.jdbc.url=jdbc:postgresql://localhost/sonar
+
+#----- MySQL
+sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&amp;characterEncoding=utf8
+
+#----- Oracle
+#sonar.jdbc.url=jdbc:oracle:thin:@localhost/XE
+
+#----- Microsoft SQLServer
+#sonar.jdbc.url=jdbc:jtds:sqlserver://localhost/sonar;SelectMethod=Cursor
+
+#----- Global database settings
+sonar.jdbc.username=sonar
+sonar.jdbc.password=sonar
+
+#----- Default source code encoding
+sonar.sourceEncoding=UTF-8
+
+#----- Security (when 'sonar.forceAuthentication' is set to 'true')
+sonar.login=admin
+sonar.password=admin
+```
+
+
 ソースコードのフォルダに移動して以下を実行
 ```
 cd /root/src/r2-app-master/cck-common
