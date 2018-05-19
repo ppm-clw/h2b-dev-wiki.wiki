@@ -1,4 +1,11 @@
-### Mysqlインストール後に出るエラー
+### 参考サイト
+
+* [centos6.xにsonarqubeをインストール](http://m-shige1979.hatenablog.com/entry/2016/01/07/080000)
+* [Analysis Parameters](https://docs.sonarqube.org/display/SONAR/Analysis+Parameters)
+
+### 1. Mysqlインストール
+
+* インストール後に出るエラー対応
 ```
 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
 ```
@@ -21,7 +28,18 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.172-b11, mixed mode)
 ### 日本語化
 https://www.monotalk.xyz/blog/install-SonarQube-on-El-Capitan/
 
-###　Runner後のエラー
+### チューニング
+SonarQubeサーバのMemoryが足らない可能性があるので、JavaOPTSに設定して確保領域を上げる。
+* [How to avoid "GC overhead limit exceeded"?](http://danlec.com/st4k#questions/47175656)
+
+### Sonar-Runnerの起動
+ソースコードのフォルダに移動して以下を実行
+```
+cd /root/src/r2-app-master/cck-common
+sh /usr/local/sonar-runner/bin/sonar-runner
+```
+###　Runner実行時のログ
+解析自体は成功してる？そのあとのデータ転送でコケている。
 ```
 9:58:21.929 INFO  - 256/256 source files have been analyzed
 19:58:21.929 INFO  - Java Main Files AST scan done: 60520 ms
@@ -63,12 +81,7 @@ INFO: ------------------------------------------------------------------------
 ```
 
 
-### Sonar-Runnerの起動
-ソースコードのフォルダに移動して以下を実行
-```
-cd /root/src/r2-app-master/cck-common
-sh /usr/local/sonar-runner/bin/sonar-runner
-```
+
 
 
 
