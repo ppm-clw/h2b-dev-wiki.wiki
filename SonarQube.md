@@ -61,7 +61,8 @@ Java(TM) SE Runtime Environment (build 1.8.0_172-b11)
 Java HotSpot(TM) 64-Bit Server VM (build 25.172-b11, mixed mode)
 ```
 
-###3. SonarQube
+### 3. SonarQube
+* インストール
 ```
 wget https://sonarsource.bintray.com/Distribution/sonarqube/sonarqube-5.6.zip
 unzip sonarqube-5.6.zip
@@ -91,9 +92,14 @@ sonar.jdbc.password=sonar
 # Only the bundled driver is supported. It can not be changed.
 sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
 ```
-
-### 日本語化
+* SonarQubeの日本語化
 https://www.monotalk.xyz/blog/install-SonarQube-on-El-Capitan/
+
+* SonarQubeの起動
+```
+sh /usr/local/sonarqube/bin/linux-x86-64/sonar.sh start
+```
+http://localhost:9000/にアクセスして表示されれば成功。
 
 ### チューニング
 SonarQubeサーバのMemoryが足らない可能性があるので、JavaOPTSに設定して確保領域を上げる。
