@@ -18,6 +18,10 @@
 |OracleJDK|1.8|http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html|
 |MySql|5.6||
 
+### Sonarqubeパラメータ
+https://docs.sonarqube.org/display/SONAR/Analysis+Parameters
+https://docs.sonarqube.org/display/PLUG/Java+Plugin+and+Bytecode
+
 ##### Property変数が5.6から変わっている
 * [sonar jdbc properties are not supported anymore in sonarqube 5.3 version
 ](https://stackoverflow.com/questions/35230453/sonar-jdbc-properties-are-not-supported-anymore-in-sonarqube-5-3-version)
