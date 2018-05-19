@@ -163,8 +163,9 @@ sh /usr/local/sonar-runner/bin/sonar-runner
 ### エラー改善・チューニング集
 
 ##### mysqlの対応
-* UTF-8 エンコードされた絵文字を MySQL / JDBC で取り扱うには？　　
-  * http://blog.k11i.biz/2012/11/utf-8-mysql-jdbc.html
+* [UTF-8 エンコードされた絵文字を MySQL / JDBC で取り扱うには？　　](http://blog.k11i.biz/2012/11/utf-8-mysql-jdbc.html)
+* [既存のカラムのCHARACTER SETを全部utf8mb4に変更する](http://d.hatena.ne.jp/nazoking/20140603/1401782657)
+
 
 ##### Runnerの実行ログ
 解析自体は成功してる？そのあとのデータ転送でコケている。
