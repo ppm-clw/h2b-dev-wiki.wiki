@@ -94,7 +94,8 @@ sonar.jdbc.password=sonar
 sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
 ```
 * SonarQubeの日本語化  
-https://www.monotalk.xyz/blog/install-SonarQube-on-El-Capitan/
+https://github.com/xpfriend/sonar-l10n-ja  
+https://www.monotalk.xyz/blog/install-SonarQube-on-El-Capitan/  
 
 * SonarQubeの起動
 ```
