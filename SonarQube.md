@@ -1,7 +1,18 @@
 ### 参考サイト
+* SonarQubeインストール
+  * [centos6.xにsonarqubeをインストール](http://m-shige1979.hatenablog.com/entry/2016/01/07/080000)
+  * [CentOS7にSonarQubeをインストールしアクセス確認まで](http://kenzo0107.hatenablog.com/entry/2016/05/19/192058)
+* SonarQube設定・チューニング
+  * [Analysis Parameters](https://docs.sonarqube.org/display/SONAR/Analysis+Parameters)
 
-* [centos6.xにsonarqubeをインストール](http://m-shige1979.hatenablog.com/entry/2016/01/07/080000)
-* [Analysis Parameters](https://docs.sonarqube.org/display/SONAR/Analysis+Parameters)
+### 環境
+
+|ツール||
+|SonarQube||
+|SonarQubeRunner||
+|OracleJDK||
+|MySql||
+
 
 ### 1. Mysqlインストール
 
