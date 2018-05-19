@@ -10,4 +10,5 @@
 ### 環境情報
 
 ##### Property変数が5.6から変わっている
-https://stackoverflow.com/questions/35230453/sonar-jdbc-properties-are-not-supported-anymore-in-sonarqube-5-3-version
+* [sonar jdbc properties are not supported anymore in sonarqube 5.3 version
+](https://stackoverflow.com/questions/35230453/sonar-jdbc-properties-are-not-supported-anymore-in-sonarqube-5-3-version)
