@@ -7,11 +7,12 @@
 
 ### 環境
 
-|ツール||
-|SonarQube||
-|SonarQubeRunner||
-|OracleJDK||
-|MySql||
+|SoftWare|version|備考|
+|---|---|---|
+|SonarQube|||
+|SonarQubeRunner|||
+|OracleJDK|||
+|MySql|||
 
 
 ### 1. Mysqlインストール
