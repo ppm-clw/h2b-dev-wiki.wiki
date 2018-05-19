@@ -11,7 +11,16 @@
 ```
 https://qiita.com/nnmr/items/79400922df5810756bce
 
-### OracleJDKインストール
+* データベース作成
+```
+mysql -uroot -e "create database sonar;"
+mysql -uroot -e "CREATE USER 'sonar' IDENTIFIED BY 'sonar';"
+mysql -uroot -e "GRANT ALL ON sonar.* TO 'sonar'@'%' IDENTIFIED BY 'sonar';"
+mysql -uroot -e "GRANT ALL ON sonar.* TO 'sonar'@'localhost' IDENTIFIED BY 'sonar';"
+```
+
+### 2.OracleJDKインストール
+OpneJDKではSonarが起動しないため、OracleJDKをインストールすること。
 * インストール前
 ```
 java version "1.7.0_181"
