@@ -11,11 +11,11 @@
 
 |SoftWare|version|備考|
 |---|---|---|
+|CentOS|6.9|Memory:2G,HDD:30G|
 |SonarQube|5.6|https://www.sonarqube.org/downloads/|
 |SonarQubeRunner|2.4|http://repo1.maven.org/maven2/org/codehaus/sonar/runner/sonar-runner-dist/2.4/|
 |OracleJDK|1.8|http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html|
 |MySql|5.6||
-
 
 ### 1. Mysqlインストール
 
