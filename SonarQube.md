@@ -5,7 +5,7 @@
   * [SonarQubeインストール（Windows）](http://daipresents.com/2016/sonnarqube/)
 * SonarQube設定・チューニング
   * [Analysis Parameters](https://docs.sonarqube.org/display/SONAR/Analysis+Parameters)
-　　　　* [SonarQube設定例](http://posaune.hatenablog.com/entry/2013/12/04/083834)
+  * [SonarQube設定例](http://posaune.hatenablog.com/entry/2013/12/04/083834)
 
 ### 環境
 
@@ -35,6 +35,10 @@ mysql -uroot -e "GRANT ALL ON sonar.* TO 'sonar'@'localhost' IDENTIFIED BY 'sona
 
 ### 2.OracleJDKインストール
 OpneJDKではSonarが起動しないため、OracleJDKをインストールすること。
+```
+yum -y install jdk-8u5-linux-x64.rpm
+```
+
 * インストール前
 ```
 java version "1.7.0_181"
