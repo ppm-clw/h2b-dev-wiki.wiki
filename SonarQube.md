@@ -106,6 +106,7 @@ INFO: ------------------------------------------------------------------------
 
 
 
+### Runner実行後のSonarサーバ側エラー
 
 ```
 2018.05.16 22:03:27 INFO  [o.s.s.c.t.CeWorkerCallableImpl] Execute task | project=jp.cocokarada:cck-common | type=REPORT | id=AWNpDFQWZIRuC0PV-51Z | submitter=admin
