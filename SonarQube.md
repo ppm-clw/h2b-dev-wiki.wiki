@@ -17,9 +17,15 @@
 |OracleJDK|1.8|http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html|
 |MySql|5.6||
 
-### 1. Mysqlインストール
-
-* インストール後に出るエラー対応
+### 1. Mysql
+* インストール
+```
+sudo yum -y install http://dev.mysql.com/get/mysql-community-release-el6-5.noarch.rpm
+sudo yum -y install mysql-community-*
+sudo service mysqld start
+sudo chkconfig mysqld on
+```
+  * インストール後に出るエラー対応
 ```
 [Warning] TIMESTAMP with implicit DEFAULT value is deprecated. Please use --explicit_defaults_for_timestamp server option (see documentation for more details).
 ```
