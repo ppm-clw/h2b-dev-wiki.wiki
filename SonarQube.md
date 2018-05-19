@@ -99,7 +99,8 @@ https://www.monotalk.xyz/blog/install-SonarQube-on-El-Capitan/
 ```
 sh /usr/local/sonarqube/bin/linux-x86-64/sonar.sh start
 ```
-http://localhost:9000/にアクセスして表示されれば成功。
+[http://localhost:9000/](http://localhost:9000/)
+にアクセスして表示されれば成功。
 
 ### チューニング
 SonarQubeサーバのMemoryが足らない可能性があるので、JavaOPTSに設定して確保領域を上げる。
