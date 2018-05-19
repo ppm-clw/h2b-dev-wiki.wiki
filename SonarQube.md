@@ -48,7 +48,7 @@ OpneJDKではSonarが起動しないため、OracleJDKをインストールす�
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 ```
-yum -y install jdk-8u5-linux-x64.rpm
+yum -y install jdk-8u172-linux-x64.rpm
 ```
 * インストール前
 ```
