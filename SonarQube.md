@@ -5,6 +5,7 @@
   * [SonarQubeインストール（Windows）](http://daipresents.com/2016/sonnarqube/)
 * SonarQube設定・チューニング
   * [Analysis Parameters](https://docs.sonarqube.org/display/SONAR/Analysis+Parameters)
+　　　　* [SonarQube設定例](http://posaune.hatenablog.com/entry/2013/12/04/083834)
 
 ### 環境
 
