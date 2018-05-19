@@ -10,6 +10,14 @@
 
 ### 環境情報
 
+|SoftWare|version|備考|
+|---|---|---|
+|CentOS|6.9|CPU:2core, Memory:2G, HDD:30G|
+|SonarQube|7.2|https://www.sonarqube.org/downloads/|
+|SonarScanner|3.2|http://repo1.maven.org/maven2/org/codehaus/sonar/runner/sonar-runner-dist/2.4/|
+|OracleJDK|1.8|http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html|
+|MySql|5.6||
+
 ##### Property変数が5.6から変わっている
 * [sonar jdbc properties are not supported anymore in sonarqube 5.3 version
 ](https://stackoverflow.com/questions/35230453/sonar-jdbc-properties-are-not-supported-anymore-in-sonarqube-5-3-version)
