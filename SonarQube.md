@@ -39,12 +39,15 @@ mysql -uroot -e "GRANT ALL ON sonar.* TO 'sonar'@'%' IDENTIFIED BY 'sonar';"
 mysql -uroot -e "GRANT ALL ON sonar.* TO 'sonar'@'localhost' IDENTIFIED BY 'sonar';"
 ```
 
-### 2.OracleJDKインストール
+### 2.OracleJDK
 OpneJDKではSonarが起動しないため、OracleJDKをインストールすること。
+* インストール
+以下からrpmファイルをダウンロードしてきてyumインストールする。  
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+
 ```
 yum -y install jdk-8u5-linux-x64.rpm
 ```
-
 * インストール前
 ```
 java version "1.7.0_181"
@@ -56,6 +59,37 @@ OpenJDK 64-Bit Server VM (build 24.181-b00, mixed mode)
 java version "1.8.0_172"
 Java(TM) SE Runtime Environment (build 1.8.0_172-b11)
 Java HotSpot(TM) 64-Bit Server VM (build 25.172-b11, mixed mode)
+```
+
+###3. SonarQube
+```
+wget https://sonarsource.bintray.com/Distribution/sonarqube/sonarqube-5.6.zip
+unzip sonarqube-5.6.zip
+mv sonarqube-5.6 /usr/local/sonarqube
+```
+* sonar.properties
+```
+#--------------------------------------------------------------------------------------------------
+# DATABASE
+#
+# IMPORTANT: the embedded H2 database is used by default. It is recommended for tests but not for
+# production use. Supported databases are MySQL, Oracle, PostgreSQL and Microsoft SQLServer.
+
+# User credentials.
+# Permissions to create tables, indices and triggers must be granted to JDBC user.
+# The schema must be created first.
+sonar.jdbc.username=sonar
+sonar.jdbc.password=sonar
+
+#----- Embedded Database (default)
+# H2 embedded database server listening port, defaults to 9092
+#sonar.embeddedDatabase.port=9092
+
+
+#----- MySQL 5.x
+# Only InnoDB storage engine is supported (not myISAM).
+# Only the bundled driver is supported. It can not be changed.
+sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
 ```
 
 ### 日本語化
