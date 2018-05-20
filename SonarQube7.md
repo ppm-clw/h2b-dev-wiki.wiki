@@ -98,7 +98,8 @@ sh /user/local/sona-scanner/bin/sonarscanner
 
 
 
-### Sonarqubeパラメータ
+### チューニング
+#### Sonarqubeパラメータ
 https://docs.sonarqube.org/display/SONAR/Analysis+Parameters
 https://docs.sonarqube.org/display/PLUG/Java+Plugin+and+Bytecode
 
