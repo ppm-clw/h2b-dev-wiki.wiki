@@ -1,5 +1,5 @@
 
-最新版Sonar７．２のインストール・設定方法。
+最新版Sonar7.2(2018/5現在)のインストール・設定方法。
 
 ### 参考サイト
 
@@ -17,6 +17,32 @@
 |SonarScanner|3.2|http://repo1.maven.org/maven2/org/codehaus/sonar/runner/sonar-runner-dist/2.4/|
 |OracleJDK|1.8|http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html|
 |MySql|5.6||
+|JavaOpts|-||
+
+### 1. MySQL
+割愛
+
+### 2. OracleJDK
+割愛
+
+### 3. SonarQube
+yumから最新のSonarQubeをインストールする。
+* インストール
+```
+wget -O /etc/yum.repos.d/sonar.repo http://downloads.sourceforge.net/project/sonar-pkg/rpm/sonar.repo
+yum -y install sonar
+```
+* 格納先
+
+|種別|Path|
+|---|---|
+|home|/ops/sonar|
+|log|/ops/sonar/logs|
+
+* 起動方法
+```
+service sonar start
+```
 
 ### Sonarqubeパラメータ
 https://docs.sonarqube.org/display/SONAR/Analysis+Parameters
