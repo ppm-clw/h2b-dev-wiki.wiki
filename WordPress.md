@@ -4,6 +4,7 @@
 * [nginxでwordpressを動かすには](https://qiita.com/fk1/items/3ef1d989d1d5e44a1d03)
 
 
+
 ### バージョン
 |SoftWare|version|備考|
 |---|---|---|
@@ -129,6 +130,16 @@ fastcgi_param  SCRIPT_FILENAME /var/www/wordpress$fastcgi_script_name;
 
 #### 5. WordPressセキュリティ対策
 https://qiita.com/4cres/items/a0a656c4066fef3c23e2
+
+* [WordPressの特定のファイルに対してNginxでIPを規制する方法](http://oxynotes.com/?p=8748)
+* [SiteGuard WP PluginがNginxに対応していないのでWP Cerberを使ってみた](https://blog.bgbgbg.net/archives/4302)
+
+* 対策内容
+|対策|内容|備考|
+|---|---|---|
+|configファイルアクセス権限|||
+|reCAPTCHA|ログイン時のロボットブロック||
+|ログイン画面へのアクセス制限|||
 
 
 #### お使いのサーバーの PHP では WordPress に必要な MySQL 拡張を利用できないようです。
