@@ -126,13 +126,14 @@ https://qiita.com/4cres/items/a0a656c4066fef3c23e2
 * [WordPressの特定のファイルに対してNginxでIPを規制する方法](http://oxynotes.com/?p=8748)
 * [SiteGuard WP PluginがNginxに対応していないのでWP Cerberを使ってみた](https://blog.bgbgbg.net/archives/4302)
 
-* 対策内容
+* 対策内容TODO
 
 |対策|内容|備考|
 |---|---|---|
-|configファイルアクセス権限|||
-|reCAPTCHA導入|ログイン時のロボットブロック||
-|ログイン画面へのアクセス制限|||
+|configファイルアクセス権限||●|
+|reCAPTCHA導入|ログイン時のロボットブロック|●|
+|ログイン画面へのアクセス制限||●|
+|海外IP遮断|http://www.cgis.biz/tools/access/||
 
 ### トラブルシューティング
 #### Not File Found
