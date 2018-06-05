@@ -3,8 +3,6 @@
 * [CentOSにnginx, php-fpm, mysqlの環境を構築する１](https://qiita.com/puttyo_bubu/items/5bf554ef2790f6435c32)
 * [nginxでwordpressを動かすには](https://qiita.com/fk1/items/3ef1d989d1d5e44a1d03)
 
-
-
 ### バージョン
 |SoftWare|version|備考|
 |---|---|---|
@@ -122,7 +120,7 @@ http://[IPアドレス]/index.php
 にアクセスしてインストール画面が表示されれば成功。
 
 
-#### 5. WordPressセキュリティ対策
+### 5. WordPressセキュリティ対策
 https://qiita.com/4cres/items/a0a656c4066fef3c23e2
 
 * [WordPressの特定のファイルに対してNginxでIPを規制する方法](http://oxynotes.com/?p=8748)
