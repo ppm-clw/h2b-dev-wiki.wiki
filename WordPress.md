@@ -122,9 +122,10 @@ http://[IPアドレス]/index.php
 
 ### 5. WordPressセキュリティ対策
 https://qiita.com/4cres/items/a0a656c4066fef3c23e2
-
 * [WordPressの特定のファイルに対してNginxでIPを規制する方法](http://oxynotes.com/?p=8748)
-* [SiteGuard WP PluginがNginxに対応していないのでWP Cerberを使ってみた](https://blog.bgbgbg.net/archives/4302)
+* プラグイン：WP Cerber
+  * [SiteGuard WP PluginがNginxに対応していないのでWP Cerberを使ってみた](https://blog.bgbgbg.net/archives/4302)
+  * [Custom login page for WordPress](https://wpcerber.com/how-to-rename-wp-login-php/)
 
 * 対策内容TODO
 
