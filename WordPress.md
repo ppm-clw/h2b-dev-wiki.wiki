@@ -127,6 +127,10 @@ nginx設定ファイルの「fastfgi_param」の指定が良くない可能性�
 fastcgi_param  SCRIPT_FILENAME /var/www/wordpress$fastcgi_script_name;
 ```
 
+#### 5. WordPressセキュリティ対策
+https://qiita.com/4cres/items/a0a656c4066fef3c23e2
+
+
 #### お使いのサーバーの PHP では WordPress に必要な MySQL 拡張を利用できないようです。
 index.phpアクセス時に表示される場合は、php-mysqlモジュールが足らない可能性がある。  
 以下のコマンドのモジュールがインストールされているかを確認する。  
