@@ -38,10 +38,6 @@ server {
     access_log /var/log/nginx/wp_access.log;
     error_log /var/log/nginx/wp_error.log;
   }
-  charset utf-8;
-  client_max_body_size 75M;
-  error_log /var/log/nginx/error.log;
-        access_log /var/log/nginx/access.log;
 }
 ```
 ### トラブルシューティング
