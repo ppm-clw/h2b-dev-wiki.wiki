@@ -4,11 +4,34 @@
 
 
 ### バージョン
+|SoftWare|version|備考|
+|---|---|---|
+|CentOS|6.9||
+|PHP|5.6||
+|MySQL|5.6||
+|Nginx|1.10.2||
+
 ### 1. PHPインストール&設定
+* epel&remiインストール
+```Shell
+rpm -Uvh http://ftp.iij.ad.jp/pub/linux/fedora/epel/6/x86_64/epel-release-6-8.noarch.rpm
+rpm -Uvh http://rpms.famillecollet.com/enterprise/remi-release-6.rpm
+```
+* PHPインストール
+```Shell
+yum install --enablerepo=remi --enablerepo=remi-php56 php php-opcache php-devel php-mbstring php-mcrypt php-mysqlnd php-phpunit-PHPUnit php-pecl-xdebug php-pecl-xhprof
+```
 
 ### 2. MySQL設定
 ※インストールは割愛
-
+```mysql
+* wordpress用のDB作成
+# mysql -uroot -p
+Enter password:　【mysqlのrootユーザのパスワード】
+mysql> create database wp;
+mysql> grant all privileges on wp.* to wp@localhost identified by '【mysqlのwpユーザのパスワード】';
+mysql> FLUSH PRIVILEGES;
+```
 
 ### 3. Nginx設定
 wordpress用のconfを作成する。    
@@ -55,8 +78,8 @@ index.phpアクセス時に表示される場合は、php-mysqlモジュール�
 ```
 yum install --enablerepo=remi --enablerepo=remi-php56 php php-opcache php-devel php-mbstring php-mcrypt php-mysqlnd php-phpunit-PHPUnit php-pecl-xdebug php-pecl-xhprof
 ```
-https://blog.kujira-station.com/201501261644
-
+https://blog.kujira-station.com/201501261644  
+**注意：php.iniのextension=mysql.soをコメントを外す必要なし。**
 #### 表示されたインストール画面に静的ファイル（CSS/JS)が適応されていない
 nginxのrootパスの問題でwordpressの静的ファイルが読み込めていない可能性あり。  
 location /　配下のブロックに「root /var/www/wordpress;」を追加する。  
