@@ -1,6 +1,7 @@
 ### 参考サイト
 * [CentOS6.7にNginx+PHP5.6+MySQLの環境を作ってWordpressの引っ越しをする](http://breaktimes.hatenablog.com/entry/2016/03/24/112038)
 * [CentOSにnginx, php-fpm, mysqlの環境を構築する１](https://qiita.com/puttyo_bubu/items/5bf554ef2790f6435c32)
+* [nginxでwordpressを動かすには](https://qiita.com/fk1/items/3ef1d989d1d5e44a1d03)
 
 
 ### バージョン
