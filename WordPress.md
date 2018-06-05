@@ -116,7 +116,7 @@ https://api.wordpress.org/secret-key/1.1/salt/
 service nginx start
 service php-fpm start
 ```
-http://[IPアドレス]/inde.php  
+http://[IPアドレス]/index.php  
 にアクセスしてインストール画面が表示されれば成功。
 ### トラブルシューティング
 #### Not File Found
