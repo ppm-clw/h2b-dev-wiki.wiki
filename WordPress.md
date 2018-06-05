@@ -120,13 +120,7 @@ service php-fpm start
 ```
 http://[IPアドレス]/index.php  
 にアクセスしてインストール画面が表示されれば成功。
-### トラブルシューティング
-#### Not File Found
-index.phpアクセス時に表示される場合、nginxアクセスログを確認する。    
-nginx設定ファイルの「fastfgi_param」の指定が良くない可能性がある。  
-```
-fastcgi_param  SCRIPT_FILENAME /var/www/wordpress$fastcgi_script_name;
-```
+
 
 #### 5. WordPressセキュリティ対策
 https://qiita.com/4cres/items/a0a656c4066fef3c23e2
@@ -141,6 +135,13 @@ https://qiita.com/4cres/items/a0a656c4066fef3c23e2
 |reCAPTCHA|ログイン時のロボットブロック||
 |ログイン画面へのアクセス制限|||
 
+### トラブルシューティング
+#### Not File Found
+index.phpアクセス時に表示される場合、nginxアクセスログを確認する。    
+nginx設定ファイルの「fastfgi_param」の指定が良くない可能性がある。  
+```
+fastcgi_param  SCRIPT_FILENAME /var/www/wordpress$fastcgi_script_name;
+```
 
 #### お使いのサーバーの PHP では WordPress に必要な MySQL 拡張を利用できないようです。
 index.phpアクセス時に表示される場合は、php-mysqlモジュールが足らない可能性がある。  
