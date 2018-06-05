@@ -22,6 +22,12 @@ rpm -Uvh http://rpms.famillecollet.com/enterprise/remi-release-6.rpm
 yum install --enablerepo=remi --enablerepo=remi-php56 php php-opcache php-devel php-mbstring php-mcrypt php-mysqlnd php-phpunit-PHPUnit php-pecl-xdebug php-pecl-xhprof
 ```
 
+* /etc/php-fpm.d/www.conf
+```php
++ user = nginx
++ group = nginx
+```
+
 ### 2. MySQL設定
 ※インストールは割愛
 ```mysql
@@ -64,10 +70,19 @@ server {
 }
 ```
 ### 4. Wordpressインストー＆設定
-* 
-
-* wp-config.php
+* ダウンロード
+最新版をダウンロードする。
 ```
+wget https://ja.wordpress.org/latest-ja.zip
+unzip latest-ja.zip
+mv wordpress /var/www/wordpress
+```
+
+* wp-config.php  
+秘密鍵は以下で生成すると便利。  
+https://api.wordpress.org/secret-key/1.1/salt/
+
+```php
 - define('DB_NAME', 'database_name_here');
 + define('DB_NAME', 'wordpress');
 
