@@ -126,7 +126,6 @@ http://[IPアドレス]/index.php
 * プラグイン：WP Cerber
   * [SiteGuard WP PluginがNginxに対応していないのでWP Cerberを使ってみた](https://blog.bgbgbg.net/archives/4302)
   * [Custom login page for WordPress](https://wpcerber.com/how-to-rename-wp-login-php/)
-
 * 対策内容TODO
 
 |対策|内容|備考|
