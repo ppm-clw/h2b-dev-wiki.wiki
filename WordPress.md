@@ -127,10 +127,11 @@ https://qiita.com/4cres/items/a0a656c4066fef3c23e2
 * [SiteGuard WP PluginがNginxに対応していないのでWP Cerberを使ってみた](https://blog.bgbgbg.net/archives/4302)
 
 * 対策内容
+
 |対策|内容|備考|
 |---|---|---|
 |configファイルアクセス権限|||
-|reCAPTCHA|ログイン時のロボットブロック||
+|reCAPTCHA導入|ログイン時のロボットブロック||
 |ログイン画面へのアクセス制限|||
 
 ### トラブルシューティング
