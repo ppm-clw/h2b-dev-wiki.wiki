@@ -10,6 +10,7 @@
 |PHP|5.6||
 |MySQL|5.6||
 |Nginx|1.10.2||
+|WordPress|5.9||
 
 ### 1. PHPインストール&設定
 * epel&remiインストール
