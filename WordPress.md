@@ -11,8 +11,9 @@
 
 
 ### 3. Nginx設定
-index.phpアクセス時に表示される場合、nginxアクセスログを確認する。  
-```
+wordpress用のconfを作成する。    
+* /etc/nginx/wp.conf
+```Nginx
 # server setting
 server {
   listen 80;
@@ -43,13 +44,7 @@ server {
         access_log /var/log/nginx/access.log;
 }
 ```
-
-
 ### トラブルシューティング
-
-###
-
-
 
 #### Not File Found
 index.phpアクセス時に表示される場合、nginxアクセスログを確認する。    
@@ -65,4 +60,8 @@ index.phpアクセス時に表示される場合は、php-mysqlモジュール�
 yum install --enablerepo=remi --enablerepo=remi-php56 php php-opcache php-devel php-mbstring php-mcrypt php-mysqlnd php-phpunit-PHPUnit php-pecl-xdebug php-pecl-xhprof
 ```
 https://blog.kujira-station.com/201501261644
+
+#### 表示されたインストール画面に静的ファイル（CSS/JS)が適応されていない
+nginxのrootパスの問題でwordpressの静的ファイルが読み込めていない可能性あり。  
+location /　配下のブロックに「root /var/www/wordpress;」を追加する。  
 
