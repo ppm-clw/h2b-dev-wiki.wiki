@@ -63,8 +63,14 @@ server {
   }
 }
 ```
+### 起動確認
+```Shell
+service nginx start
+service php-fpm start
+```
+http://[IPアドレス]/inde.php  
+にアクセスしてインストール画面が表示されれば成功。
 ### トラブルシューティング
-
 #### Not File Found
 index.phpアクセス時に表示される場合、nginxアクセスログを確認する。    
 nginx設定ファイルの「fastfgi_param」の指定が良くない可能性がある。  
