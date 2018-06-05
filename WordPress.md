@@ -139,3 +139,6 @@ https://blog.kujira-station.com/201501261644
 nginxのrootパスの問題でwordpressの静的ファイルが読み込めていない可能性あり。  
 location /　配下のブロックに「root /var/www/wordpress;」を追加する。  
 
+#### 初期インストール時にパスワードを忘れた場合
+http://d.hatena.ne.jp/tanamon/20131017/1382023373
+
