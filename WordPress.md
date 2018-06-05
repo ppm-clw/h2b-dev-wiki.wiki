@@ -63,6 +63,38 @@ server {
   }
 }
 ```
+### 4. Wordpressインストー＆設定
+* 
+
+* wp-config.php
+```
+- define('DB_NAME', 'database_name_here');
++ define('DB_NAME', 'wordpress');
+
+- define('DB_USER', 'username_here');
++ define('DB_USER', 'dbuser');
+
+- define('DB_PASSWORD', 'password_here');
++ define('DB_PASSWORD', '設定したパスワード');
+
+- define('AUTH_KEY',         'put your unique phrase here');
+- define('SECURE_AUTH_KEY',  'put your unique phrase here');
+- define('LOGGED_IN_KEY',    'put your unique phrase here');
+- define('NONCE_KEY',        'put your unique phrase here');
+- define('AUTH_SALT',        'put your unique phrase here');
+- define('SECURE_AUTH_SALT', 'put your unique phrase here');
+- define('LOGGED_IN_SALT',   'put your unique phrase here');
+- define('NONCE_SALT',       'put your unique phrase here');
++ define('AUTH_KEY',         'ランダムな文字列');
++ define('SECURE_AUTH_KEY',  'ランダムな文字列');
++ define('LOGGED_IN_KEY',    'ランダムな文字列');
++ define('NONCE_KEY',        'ランダムな文字列');
++ define('AUTH_SALT',        'ランダムな文字列');
++ define('SECURE_AUTH_SALT', 'ランダムな文字列');
++ define('LOGGED_IN_SALT',   'ランダムな文字列');
++ define('NONCE_SALT',       'ランダムな文字列');
+```
+
 ### 起動確認
 ```Shell
 service nginx start
