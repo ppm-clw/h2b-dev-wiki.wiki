@@ -135,6 +135,7 @@ http://[IPアドレス]/index.php
 |reCAPTCHA導入|ログイン時のロボットブロック|●|
 |ログイン画面へのアクセス制限||●|
 |海外IP遮断|http://www.cgis.biz/tools/access/||
+|バックアップ|||
 
 ### トラブルシューティング
 #### Not File Found
