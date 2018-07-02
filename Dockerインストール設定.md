@@ -1,12 +1,14 @@
 # 参考サイト
-https://qiita.com/soushiy/items/4a600b0a545701e4fd15
+https://weblabo.oscasierra.net/docker-ce-install-centos7/
+
+# 環境一覧
+|SoftWare|version|備考|
+|---|---|---|
+|CentOS|7.5|CPU:2core, Memory:16G, HDD:500G|
+|Docker|1.37|API version:1.37, Clinet,Server:18.03.1-ce|
+
 
 # インストール
-```shell
-yum -y --enablerepo=remi,epel,rpmforge install docker-io
-```
+
 
 # 起動
-```shell
-service docker start
-```
